@@ -1,0 +1,2 @@
+# GM-DORAEMON-Ω v0.1
+Offline symbolic checkpoint recovery. Run `python3 -m unittest -v` in this directory. Four local tests passed on reconstructed source. Trusted checkpoint is an external assumption, not authentication. No durable storage, network, automatic execution, deployment, consciousness or indefinite survival. Conceptual links to ST44/ST45, PRST-001, DARC-Net and GM-LIFE; adapters not implemented. Independent human review required.
